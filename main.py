@@ -16,10 +16,14 @@ ENTRY = (
 )
 
 
-def main() -> None:
+def write_entry(text: str) -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
+        fh.write(text)
+
+
+def main() -> None:
+    write_entry(ENTRY)
     print(ENTRY)
 
 
